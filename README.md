@@ -1,1 +1,1 @@
-# web-development-open-systems-linkedin-group
+# Web Development & Open Systems LinkedIn Group
